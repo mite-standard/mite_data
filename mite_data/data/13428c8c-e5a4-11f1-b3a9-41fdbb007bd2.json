@@ -1,7 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
-    "comment": "Multifunctional SAM-dependent mitomycin methyltransferase: C9a-O-methylation, C9a-methoxy loss with aziridine opening, then C1-O- and C2-N-methylation of the opened product. Experiments used S. caespitosus ATCC 27422.",
+    "comment": "Multifunctional SAM-dependent mitomycin methyltransferase: C9a-O-methylation, C9a-methoxy loss with aziridine opening, then C1-O- and C2-N-methylation of the opened product.",
     "changelog": [
         {
             "version": "1",
@@ -37,7 +37,7 @@
                 "Methylation"
             ],
             "description": "C9a-O-methylation of aziridinomitosanes, both C9-S and C9-R series",
-            "reactionSMARTS": "[#6X4:1](-[#8H1:2])(-[#7X3:3])(-[#6:4])-[#6:5]>>[#6X4:1](-[#8:2]-[#6])(-[#7X3:3])(-[#6:4])-[#6:5]",
+            "reactionSMARTS": "[#6:1]-[#8:2]-[#6:3]1=[#6:4](-[#6:5])-[#6:6](=[#8:7])-[#6:8]2=[#6:9](-[#6:10]-1=[#8:11])-[#6:12](-[#6:13]-[#8:14]-[#6:15](-[#7:16])=[#8:17])-[#6@@:18]1(-[#8H1:19])-[#6@H:20]3-[#7:21]-[#6@H:22]-3-[#6:23]-[#7:24]-2-1>>[#6:1]-[#8:2]-[#6:3]1=[#6:4](-[#6:5])-[#6:6](=[#8:7])-[#6:8]2=[#6:9](-[#6:10]-1=[#8:11])-[#6:12](-[#6:13]-[#8:14]-[#6:15](-[#7:16])=[#8:17])-[#6@@:18]1(-[#8:19]-[#6])-[#6@H:20]3-[#7:21]-[#6@H:22]-3-[#6:23]-[#7:24]-2-1",
             "reactions": [
                 {
                     "substrate": "COC1=C(C)C(=O)C2=C(C1=O)[C@@H](COC(N)=O)[C@@]1(O)[C@H]3N[C@H]3CN21",
@@ -79,8 +79,8 @@
                 "Hydrolysis",
                 "Other"
             ],
-            "description": "MitM eliminates the C9a-methoxy group as methanol, giving an aziridinomitosene; its aziridine then opens by hydrolysis, which the paper proposes is at least partly non-enzymatic. No methyl is transferred.",
-            "reactionSMARTS": "[#6X4:1](-[#8:2]-[#6H3:3])(-[#6X4H1:5])(-[#7X3:4])-[#6:6]1-[#6:7]-[#7X3:9]-1>>[#6H0:1](=[#6H0:5])(-[#7:4])-[#6:6](-[#8H1])-[#6:7]-[#7H1:9]",
+            "description": "MitM eliminates the C9a-methoxy group as methanol, giving an aziridinomitosene; its aziridine then opens by hydrolysis, which is partly non-enzymatic. No methyl is transferred.",
+            "reactionSMARTS": "[#6:1]-[#8:2]-[#6:3]1=[#6:4](-[#6:5])-[#6:6](=[#8:7])-[#6:8]2=[#6:9](-[#6:10]-1=[#8:11])-[#6:12](-[#6:13]-[#8:14]-[#6:15](-[#7:16])=[#8:17])-[#6@@:18]1(-[#8:19]-[#6:20])-[#6@@H:21]3-[#6@H:22](-[#6:23]-[#7:24]-2-1)-[#7:25]-3-[#6:26]>>[#6:26]-[#7:25]-[#6@H:22]1-[#6:23]-[#7:24]2:[#6:8]3:[#6:9](:[#6H0:12](-[#6:13]-[#8:14]-[#6:15](-[#7:16])=[#8:17]):[#6:18]:2-[#6@H:21]-1-[#8])-[#6:10](=[#8:11])-[#6:3](-[#8:2]-[#6:1])=[#6:4](-[#6:5])-[#6:6]-3=[#8:7]",
             "reactions": [
                 {
                     "substrate": "COC1=C(C)C(=O)C2=C(C1=O)[C@H](COC(N)=O)[C@@]1(OC)[C@@H]3[C@H](CN21)N3C",
@@ -115,7 +115,7 @@
                 "Methylation"
             ],
             "description": "C1-O-methylation of the ring-opened mitosene; only 1,2-trans substrates are accepted",
-            "reactionSMARTS": "[#8H1:1]-[#6X4;R:2](-[#6;a:3])-[#6X4;R:4]-[#7X3:5]>>[#8:1](-[#6])-[#6X4;R:2](-[#6;a:3])-[#6X4;R:4]-[#7X3:5]",
+            "reactionSMARTS": "[#7:2]-[#6@H:3]1-[#6:4]-[#7:5]2:[#6:6]3:[#6:7](:[#6:8](-[#6:9]-[#8:10]-[#6:11](-[#7:12])=[#8:13]):[#6:14]:2-[#6@@H:15]-1-[#8H1:16])-[#6:17](=[#8:18])-[#6:19](-[#8:20]-[#6:21])=[#6:22](-[#6:23])-[#6:24]-3=[#8:25]>>[#7:2]-[#6@H:3]1-[#6:4]-[#7:5]2:[#6:6]3:[#6:7](:[#6:8](-[#6:9]-[#8:10]-[#6:11](-[#7:12])=[#8:13]):[#6:14]:2-[#6@@H:15]-1-[#8:16]-[#6])-[#6:17](=[#8:18])-[#6:19](-[#8:20]-[#6:21])=[#6:22](-[#6:23])-[#6:24]-3=[#8:25]",
             "reactions": [
                 {
                     "substrate": "CN[C@H]1Cn2c3c(c(COC(N)=O)c2[C@@H]1O)C(=O)C(OC)=C(C)C3=O",
@@ -123,7 +123,7 @@
                         "CN[C@H]1Cn2c3c(c(COC(N)=O)c2[C@@H]1OC)C(=O)C(OC)=C(C)C3=O"
                     ],
                     "isIntermediate": true,
-                    "description": "1,2-trans 1-hydroxy-2-(methylamino)mitosene to its 1-methoxy congener; confirmed against a prepared standard"
+                    "description": "1,2-trans 1-hydroxy-2-(methylamino)mitosene to its 1-methoxy congener."
                 },
                 {
                     "substrate": "COC1=C(C)C(=O)c2c(c(COC(N)=O)c3n2C[C@H](N(C)C)[C@H]3O)C1=O",
@@ -148,7 +148,7 @@
                 "Methylation"
             ],
             "description": "C2-N-methylation of the aziridine-derived secondary amine of the ring-opened mitosene",
-            "reactionSMARTS": "[#6H3:3]-[#7H1;X3:1]-[#6X4;R:2]-[#6X4;R:4]-[#8X2:5]>>[#6H3:3]-[#7X3:1](-[#6H3])-[#6X4;R:2]-[#6X4;R:4]-[#8X2:5]",
+            "reactionSMARTS": "[#6:1]-[#7H1:2]-[#6@H:3]1-[#6:4]-[#7:5]2:[#6:6]3:[#6:7](:[#6:8](-[#6:9]-[#8:10]-[#6:11](-[#7:12])=[#8:13]):[#6:14]:2-[#6:15]-1-[#8:16])-[#6:17](=[#8:18])-[#6:19](-[#8:20]-[#6:21])=[#6:22](-[#6:23])-[#6:24]-3=[#8:25]>>[#6:1]-[#7:2](-[#6@H:3]1-[#6:4]-[#7:5]2:[#6:6]3:[#6:7](:[#6:8](-[#6:9]-[#8:10]-[#6:11](-[#7:12])=[#8:13]):[#6:14]:2-[#6:15]-1-[#8:16])-[#6:17](=[#8:18])-[#6:19](-[#8:20]-[#6:21])=[#6:22](-[#6:23])-[#6:24]-3=[#8:25])-[#6]",
             "reactions": [
                 {
                     "substrate": "CN[C@H]1Cn2c3c(c(COC(N)=O)c2[C@H]1O)C(=O)C(OC)=C(C)C3=O",
@@ -164,7 +164,7 @@
                         "COC1=C(C)C(=O)c2c(c(COC(N)=O)c3n2C[C@H](N(C)C)[C@H]3O)C1=O"
                     ],
                     "isIntermediate": true,
-                    "description": "1,2-trans 1-hydroxy-2-(methylamino)mitosene to the 2-(dimethylamino) congener; the enzyme-SAH-product complex was solved (PDB 22AS)"
+                    "description": "1,2-trans 1-hydroxy-2-(methylamino)mitosene to the 2-(dimethylamino) congener."
                 },
                 {
                     "substrate": "CN[C@H]1Cn2c3c(c(COC(N)=O)c2[C@@H]1OC)C(=O)C(OC)=C(C)C3=O",
