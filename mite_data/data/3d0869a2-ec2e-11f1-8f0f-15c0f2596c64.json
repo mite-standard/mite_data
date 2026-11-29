@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "SAM-dependent O-methyltransferase that methylates the 4'-OH of both noviosyl rings of the dimeric coumermycin scaffold.",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,63 @@
     ],
     "enzyme": {
         "name": "CouP",
+        "description": "Class I methyltransferase",
+        "references": [
+            "doi:10.1021/bi048457z"
+        ],
         "databaseIds": {
             "uniprot": "Q9F8T8",
-            "genpept": ""
+            "genpept": "AAG29794.1",
+            "mibig": "BGC0000833"
         },
-        "references": [
-            "doi:"
-        ]
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Methylation"
+            ],
+            "description": "4'-O-methylation of a noviosyl ring of the bisnoviosyl coumermycin scaffold; acts twice, distributively, on the two arms.",
+            "reactionSMARTS": "[#6:3]-[#6:4](=[#8:5])-[#7:6]-[#6:7]1:[#6:8](-[#8:9]):[#6:10]2:[#6:11]:[#6:12]:[#6:13](-[#8:14]-[#6@@H:15]3-[#8:16]-[#6:17](-[#6:18])(-[#6:19])-[#6@H:20](-[#8H1:21])-[#6@@H:22](-[#8:23])-[#6@H:24]-3-[#8:25]):[#6:26](-[#6:27]):[#6:28]:2:[#8:29]:[#6:30]:1=[#8:31]>>[#6:3]-[#6:4](=[#8:5])-[#7:6]-[#6:7]1:[#6:8](-[#8:9]):[#6:10]2:[#6:11]:[#6:12]:[#6:13](-[#8:14]-[#6@@H:15]3-[#8:16]-[#6:17](-[#6:18])(-[#6:19])-[#6@H:20](-[#8:21]-[#6])-[#6@@H:22](-[#8:23])-[#6@H:24]-3-[#8:25]):[#6:26](-[#6:27]):[#6:28]:2:[#8:29]:[#6:30]:1=[#8:31]",
             "reactions": [
                 {
+                    "substrate": "Cc1c(C(=O)Nc2c(O)c3ccc(O[C@@H]4OC(C)(C)[C@H](O)[C@@H](O)[C@H]4O)c(C)c3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O[C@@H]3OC(C)(C)[C@H](O)[C@@H](O)[C@H]3O)c(C)c2oc1=O",
                     "products": [
-                        ""
-                    ]
+                        "CO[C@@H]1[C@@H](O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4c[nH]c(C(=O)Nc5c(O)c6ccc(O[C@@H]7OC(C)(C)[C@H](O)[C@@H](O)[C@H]7O)c(C)c6oc5=O)c4C)c(=O)oc3c2C)OC1(C)C",
+                        "CO[C@@H]1[C@@H](O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4[nH]cc(C(=O)Nc5c(O)c6ccc(O[C@@H]7OC(C)(C)[C@H](O)[C@@H](O)[C@H]7O)c(C)c6oc5=O)c4C)c(=O)oc3c2C)OC1(C)C"
+                    ],
+                    "isIntermediate": true,
+                    "description": "First methylation of the bisnoviosyl CouM product; both monomethyl regioisomers are formed."
+                },
+                {
+                    "substrate": "CO[C@@H]1[C@@H](O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4c[nH]c(C(=O)Nc5c(O)c6ccc(O[C@@H]7OC(C)(C)[C@H](O)[C@@H](O)[C@H]7O)c(C)c6oc5=O)c4C)c(=O)oc3c2C)OC1(C)C",
+                    "products": [
+                        "CO[C@@H]1[C@@H](O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4c[nH]c(C(=O)Nc5c(O)c6ccc(O[C@@H]7OC(C)(C)[C@H](OC)[C@@H](O)[C@H]7O)c(C)c6oc5=O)c4C)c(=O)oc3c2C)OC1(C)C"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Second methylation of one monomethyl regioisomer"
+                },
+                {
+                    "substrate": "CO[C@@H]1[C@@H](O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4[nH]cc(C(=O)Nc5c(O)c6ccc(O[C@@H]7OC(C)(C)[C@H](O)[C@@H](O)[C@H]7O)c(C)c6oc5=O)c4C)c(=O)oc3c2C)OC1(C)C",
+                    "products": [
+                        "CO[C@@H]1[C@@H](O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4c[nH]c(C(=O)Nc5c(O)c6ccc(O[C@@H]7OC(C)(C)[C@H](OC)[C@@H](O)[C@H]7O)c(C)c6oc5=O)c4C)c(=O)oc3c2C)OC1(C)C"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Second methylation of the other monomethyl regioisomer"
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1021/bi048457z"
+                ]
+            }
         }
     ]
 }
