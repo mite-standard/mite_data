@@ -1,0 +1,79 @@
+{
+    "accession": "MITE9999999",
+    "status": "active",
+    "comment": "DiaC is a ketoreductase active on PKS-derived coumarins.",
+    "changelog": [
+        {
+            "version": "1",
+            "date": "2026-08-30",
+            "contributors": [
+                "0009-0008-8086-5325"
+            ],
+            "reviewers": [
+                "0000-0003-4819-2251"
+            ],
+            "comment": "Fixed reaction SMARTS and added one reaction example demonstrated in vitro."
+        }
+    ],
+    "enzyme": {
+        "name": "DiaC",
+        "description": "short-chain dehydrogenase/reductase (SDR)",
+        "references": [
+            "doi:10.1021/jacs.1c02868"
+        ],
+        "databaseIds": {
+            "uniprot": "Q2U890",
+            "genpept": "BAE62225.1",
+            "mibig": "BGC0002237"
+        },
+        "cofactors": {
+            "organic": [
+                "NADP"
+            ]
+        }
+    },
+    "reactions": [
+        {
+            "tailoring": [
+                "Reduction"
+            ],
+            "description": "C10 ketoreduction in the biosynthetic pathway of dichlorodiaporthins",
+            "reactionSMARTS": "[#6:1](-[#6:17])(-[#6:3]-[#6:4]1:[#8:16]:[#6:14](=[#8:15]):[#6:13]2:[#6:6](:[#6:7]:[#6:8](:[#6:10]:[#6:11]:2-[#8:12])-[#8:9]):[#6:5]:1)=[#8:2]>>[#6@@:1](-[#6:17])(-[#6:3]-[#6:4]1:[#8:16]:[#6:14](=[#8:15]):[#6:13]2:[#6:6](:[#6:7]:[#6:8](:[#6:10]:[#6:11]:2-[#8:12])-[#8:9]):[#6:5]:1)/[#8:2]",
+            "reactions": [
+                {
+                    "substrate": "CC(=O)CC(=O)Cc1cc2cc(O)cc(O)c2c(=O)o1",
+                    "products": [
+                        "CC(=O)C[C@H](O)Cc1cc2cc(O)cc(O)c2c(=O)o1"
+                    ],
+                    "isIntermediate": true,
+                    "description": "C10 detoreduction of dehydrocitreoisocoumarin intermediate to yield a shunt product"
+                },
+                {
+                    "substrate": "O=C(CCl)Cc1cc2cc(O)cc(O)c2c(=O)o1",
+                    "products": [
+                        "O=c1oc(C[C@@H](O)CCl)cc2cc(O)cc(O)c12"
+                    ],
+                    "isIntermediate": true,
+                    "description": "C10 ketoreduction of monochlorynated deacetylated intermediate to yield a shunt product in vitro"
+                },
+                {
+                    "substrate": "O=C(Cc1cc2cc(O)cc(O)c2c(=O)o1)C(Cl)Cl",
+                    "products": [
+                        "O=c1oc(C[C@@H](O)C(Cl)Cl)cc2cc(O)cc(O)c12"
+                    ],
+                    "isIntermediate": true,
+                    "description": "C10 ketoreduction of dichlorinated deacetylated intermediate in the biosynthesis of chlorinated orthosporin and dichlorodiaporthin"
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "Heterologous expression",
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1021/jacs.1c02868"
+                ]
+            }
+        }
+    ]
+}
