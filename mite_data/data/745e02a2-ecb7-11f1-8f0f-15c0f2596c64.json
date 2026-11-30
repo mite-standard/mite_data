@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "AspX selectively chlorinates L-aspartic acid at C3 but does not act on any of the other amino acids.",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,97 @@
     ],
     "enzyme": {
         "name": "AspX",
-        "databaseIds": {
-            "uniprot": "UPI000971AFA4",
-            "genpept": ""
-        },
+        "description": "Non-heme halogenase",
         "references": [
-            "doi:"
-        ]
+            "doi:10.1038/s41586-026-10716-z"
+        ],
+        "databaseIds": {
+            "uniprot": "UPI000971AFA4"
+        },
+        "cofactors": {
+            "organic": [
+                "a-Ketoglutaric acid"
+            ],
+            "inorganic": [
+                "Fe"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Halogenation"
+            ],
+            "description": "AspX catalyses the conversion of L-aspartic acid into 3S-chloro-L-aspartic acid.",
+            "reactionSMARTS": "[#8;-:1]-[#6:2](=[#8:6])-[#6:3]-[#6@:4](/[#7;+:7])-[#6:5](=[#8:9])-[#8;-:8]>>[#8;-:1]-[#6:2](=[#8:6])-[#6@@:3](/Cl)-[#6@:4](/[#7;+:7])-[#6:5](=[#8:9])-[#8;-:8]",
             "reactions": [
                 {
+                    "substrate": "[NH3+][C@@H](CC(=O)[O-])C(=O)[O-]",
                     "products": [
-                        ""
-                    ]
+                        "[NH3+][C@H](C(=O)[O-])[C@H](Cl)C(=O)[O-]"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Chlorination of L-aspartate at the C3 carbon to give 3S-chloro-L-aspartate."
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1038/s41586-026-10716-z"
+                ]
+            }
+        },
+        {
+            "tailoring": [
+                "Halogenation"
+            ],
+            "description": "AspX can also transfer alternative anions (Br\u2212 and N3 \u2212) to produce bromo- and azido-L-aspartic acid derivatives.",
+            "reactionSMARTS": "[#8;-:1]-[#6:2](=[#8:6])-[#6:3]-[#6@:4](/[#7;+:7])-[#6:5](=[#8:9])-[#8;-:8]>>[#8;-:1]-[#6:2](=[#8:6])-[#6:3](-Br)-[#6@:4](/[#7;+:7])-[#6:5](=[#8:9])-[#8;-:8]",
+            "reactions": [
+                {
+                    "substrate": "[NH3+][C@@H](CC(=O)[O-])C(=O)[O-]",
+                    "products": [
+                        "[NH3+][C@H](C(=O)[O-])C(Br)C(=O)[O-]"
+                    ],
+                    "isIntermediate": false,
+                    "description": "AspX can also catalyse the bromination of L-aspartate to give 3-bromo-L-aspartate."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1038/s41586-026-10716-z"
+                ]
+            }
+        },
+        {
+            "tailoring": [
+                "Other"
+            ],
+            "description": "AspX can also transfer alternative anions (Br\u2212 and N3 \u2212) to produce bromo- and azido-L-aspartic acid derivatives.",
+            "reactionSMARTS": "[#8;-:1]-[#6:2](=[#8:6])-[#6:3]-[#6@:4](/[#7;+:7])-[#6:5](=[#8:9])-[#8;-:8]>>[#8;-:1]-[#6:2](=[#8:6])-[#6:3](-[#7]=[#7;+]=[#7;-])-[#6@:4](/[#7;+:7])-[#6:5](=[#8:9])-[#8;-:8]",
+            "reactions": [
+                {
+                    "substrate": "[NH3+][C@@H](CC(=O)[O-])C(=O)[O-]",
+                    "products": [
+                        "[N-]=[N+]=NC(C(=O)[O-])[C@H]([NH3+])C(=O)[O-]"
+                    ],
+                    "isIntermediate": false,
+                    "description": "AspX can also catalyse the azidation of L-aspartate to give 3-azido-L-aspartate."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1038/s41586-026-10716-z"
+                ]
+            }
         }
     ]
 }
