@@ -38,7 +38,7 @@
                 "Methylation"
             ],
             "description": "C8-methylation of an N-acylated 3-amino-4,7-dihydroxycoumarin with a free 7-OH; acts twice on the diamide",
-            "reactionSMARTS": "[#6H1:1]1~[#6:2](-[OX2H1:3])~[#6H1:4]~[#6H1:5]~[#6:6]2~[#6:7]~1~[#8:8]~[#6:9](=[#8:10])~[#6:11](-[NX3H1:12]-[#6:13]=[#8:14])~[#6:15]~2-[OX2H1:16]>>[#6:1]1(-[CH3])~[#6:2](-[OX2H1:3])~[#6H1:4]~[#6H1:5]~[#6:6]2~[#6:7]~1~[#8:8]~[#6:9](=[#8:10])~[#6:11](-[NX3H1:12]-[#6:13]=[#8:14])~[#6:15]~2-[OX2H1:16]",
+            "reactionSMARTS": "[cH1:1]1:[c:2](-[OX2H1:3]):[cH1:4]:[cH1:5]:[c:6]2:[c:7]:1:[o:8]:[c:9](=[OX1:10]):[c:11](-[NX3H1:12]-[C:13]=[OX1:14]):[c:15]:2-[OX2H1:16]>>[c:1]1(-[CH3]):[c:2](-[OX2H1:3]):[cH1:4]:[cH1:5]:[c:6]2:[c:7]:1:[o:8]:[c:9](=[OX1:10]):[c:11](-[NX3H1:12]-[C:13]=[OX1:14]):[c:15]:2-[OX2H1:16]",
             "reactions": [
                 {
                     "substrate": "Cc1c(C(=O)O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O",
