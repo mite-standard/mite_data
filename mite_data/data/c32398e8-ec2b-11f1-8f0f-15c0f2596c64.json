@@ -1,0 +1,102 @@
+{
+    "accession": "MITE9999999",
+    "status": "pending",
+    "comment": "SAM-dependent C-methyltransferase that methylates C8 of both aminocoumarin units in coumermycin A1 assembly, acting on the CouL mono- and diamides before CouM glycosylation.",
+    "changelog": [
+        {
+            "version": "1",
+            "date": "2026-11-29",
+            "contributors": [
+                "0009-0003-3131-7166"
+            ],
+            "reviewers": [
+                "BBBBBBBBBBBBBBBBBBBBBBBB"
+            ],
+            "comment": "New entry."
+        }
+    ],
+    "enzyme": {
+        "name": "CouO",
+        "description": "Class I methyltransferase",
+        "references": [
+            "doi:10.1021/bi051599o"
+        ],
+        "databaseIds": {
+            "uniprot": "Q9F8T9",
+            "genpept": "AAG29793.1",
+            "mibig": "BGC0000833"
+        },
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ]
+        }
+    },
+    "reactions": [
+        {
+            "tailoring": [
+                "Methylation"
+            ],
+            "description": "C8-methylation of an N-acylated 3-amino-4,7-dihydroxycoumarin with a free 7-OH; acts twice on the diamide",
+            "reactionSMARTS": "[cH1:1]1:[c:2](-[OX2H1:3]):[cH1:4]:[cH1:5]:[c:6]2:[c:7]:1:[o:8]:[c:9](=[OX1:10]):[c:11](-[NX3H1:12]-[C:13]=[OX1:14]):[c:15]:2-[OX2H1:16]>>[c:1]1(-[CH3]):[c:2](-[OX2H1:3]):[cH1:4]:[cH1:5]:[c:6]2:[c:7]:1:[o:8]:[c:9](=[OX1:10]):[c:11](-[NX3H1:12]-[C:13]=[OX1:14]):[c:15]:2-[OX2H1:16]",
+            "reactions": [
+                {
+                    "substrate": "Cc1c(C(=O)O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O",
+                    "products": [
+                        "Cc1c(C(=O)O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)c(C)c2oc1=O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Desmethyl-monoamide to methyl-monoamide"
+                },
+                {
+                    "substrate": "Cc1c(C(=O)Nc2c(O)c3ccc(O)cc3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O",
+                    "products": [
+                        "Cc1c(C(=O)Nc2c(O)c3ccc(O)cc3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)c(C)c2oc1=O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Desmethyl-diamide to monomethyl-diamide (pyrrole C2-side coumarin)"
+                },
+                {
+                    "substrate": "Cc1c(C(=O)Nc2c(O)c3ccc(O)cc3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O",
+                    "products": [
+                        "Cc1c(C(=O)Nc2c(O)c3ccc(O)c(C)c3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Desmethyl-diamide to monomethyl-diamide (pyrrole C4-side coumarin)"
+                },
+                {
+                    "substrate": "Cc1c(C(=O)Nc2c(O)c3ccc(O)cc3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)c(C)c2oc1=O",
+                    "products": [
+                        "Cc1c(C(=O)Nc2c(O)c3ccc(O)c(C)c3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)c(C)c2oc1=O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Monomethyl-diamide to bismethyl-diamide"
+                },
+                {
+                    "substrate": "Cc1c(C(=O)Nc2c(O)c3ccc(O)c(C)c3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O",
+                    "products": [
+                        "Cc1c(C(=O)Nc2c(O)c3ccc(O)c(C)c3oc2=O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)c(C)c2oc1=O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Monomethyl-diamide to bismethyl-diamide"
+                },
+                {
+                    "substrate": "CC(C)=CCc1cc(C(=O)Nc2c(O)c3ccc(O)cc3oc2=O)ccc1O",
+                    "products": [
+                        "CC(C)=CCc1cc(C(=O)Nc2c(O)c3ccc(O)c(C)c3oc2=O)ccc1O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Non-native substrate from novobiocin biosynthesis: desmethyl-novobiocic acid to novobiocic acid"
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1021/bi051599o"
+                ]
+            }
+        }
+    ]
+}
