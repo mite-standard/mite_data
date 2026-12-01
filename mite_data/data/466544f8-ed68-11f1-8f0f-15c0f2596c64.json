@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "SAM-dependent C-methyltransferase that methylates C8 of the aminocoumarin ring after NovL amide formation.",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,54 @@
     ],
     "enzyme": {
         "name": "NovO",
+        "description": "Class I methyltransferase",
+        "references": [
+            "doi:10.1021/bi051599o"
+        ],
         "databaseIds": {
             "uniprot": "Q9L9F3",
-            "genpept": ""
+            "genpept": "AAF67508.2",
+            "mibig": "BGC0000834"
         },
-        "references": [
-            "doi:"
-        ]
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Methylation"
+            ],
+            "description": "C8-methylation of an N-acylated 3-amino-4,7-dihydroxycoumarin with a free 7-OH",
+            "reactionSMARTS": "[cH1:1]1:[c:2](-[OX2H1:3]):[cH1:4]:[cH1:5]:[c:6]2:[c:7]:1:[o:8]:[c:9](=[OX1:10]):[c:11](-[NX3H1:12]-[C:13]=[OX1:14]):[c:15]:2-[OX2H1:16]>>[c:1]1(-[CH3]):[c:2](-[OX2H1:3]):[cH1:4]:[cH1:5]:[c:6]2:[c:7]:1:[o:8]:[c:9](=[OX1:10]):[c:11](-[NX3H1:12]-[C:13]=[OX1:14]):[c:15]:2-[OX2H1:16]",
             "reactions": [
                 {
+                    "substrate": "CC(C)=CCc1cc(C(=O)Nc2c(O)c3ccc(O)cc3oc2=O)ccc1O",
                     "products": [
-                        ""
-                    ]
+                        "CC(C)=CCc1cc(C(=O)Nc2c(O)c3ccc(O)c(C)c3oc2=O)ccc1O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "desmethyl-novobiocic acid to novobiocic acid"
+                },
+                {
+                    "substrate": "Cc1c(C(=O)O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)cc2oc1=O",
+                    "products": [
+                        "Cc1c(C(=O)O)c[nH]c1C(=O)Nc1c(O)c2ccc(O)c(C)c2oc1=O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "desmethyl-monoamide to methyl-monoamide"
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1021/bi051599o"
+                ]
+            }
         }
     ]
 }
