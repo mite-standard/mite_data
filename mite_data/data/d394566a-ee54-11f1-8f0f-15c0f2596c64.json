@@ -1,0 +1,71 @@
+{
+    "accession": "MITE9999999",
+    "status": "pending",
+    "comment": "SAM-dependent C-methyltransferase that methylates the C-25 olefin of lyngbyatoxin A. The resulting cation undergoes a 1,2-hydride shift and ring closure onto the indole arene, giving teleocidin B-1 and B-4.",
+    "changelog": [
+        {
+            "version": "1",
+            "date": "2026-12-02",
+            "contributors": [
+                "0009-0003-3131-7166"
+            ],
+            "reviewers": [
+                "BBBBBBBBBBBBBBBBBBBBBBBB"
+            ],
+            "comment": "New entry."
+        }
+    ],
+    "enzyme": {
+        "name": "TleD",
+        "description": "Class I methyltransferase",
+        "references": [
+            "doi:10.1021/ja505224r"
+        ],
+        "databaseIds": {
+            "uniprot": "A0A077K7L1",
+            "genpept": "BAP27961.1"
+        },
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ]
+        }
+    },
+    "reactions": [
+        {
+            "tailoring": [
+                "Cyclization",
+                "Methylation"
+            ],
+            "description": "C-25 methylation of lyngbyatoxin A followed by 1,2-hydride shift and ring closure of C-25 onto C-6, giving the teleocidin B skeleton. Both C-25 epimers share this template",
+            "reactionSMARTS": "[CH2:1]=[CH:2][C@@:3]([CH3:4])([CH2:5][CH2:6][CH:7]=[C:8]([CH3:9])[CH3:10])[c:11]1[cH:12][cH:13][c:14]2[c:15]3[c:16]([cH:17][nH:18][c:19]13)[CH2:20][C@@H:21]([CH2:22][O:23])[NH:24][C:25](=[O:26])[C@H:27]([CH:28]([CH3:29])[CH3:30])[N:31]2[CH3:32]>>C[C:7]1([CH:8]([CH3:9])[CH3:10])[CH2:6][CH2:5][C@@:3]([CH:2]=[CH2:1])([CH3:4])[c:11]2[c:12]1[cH:13][c:14]1[c:15]3[c:16]([cH:17][nH:18][c:19]23)[CH2:20][C@@H:21]([CH2:22][O:23])[NH:24][C:25](=[O:26])[C@H:27]([CH:28]([CH3:29])[CH3:30])[N:31]1[CH3:32]",
+            "reactions": [
+                {
+                    "substrate": "C=C[C@@](C)(CCC=C(C)C)c1ccc2c3c(c[nH]c13)C[C@@H](CO)NC(=O)[C@H](C(C)C)N2C",
+                    "products": [
+                        "C=C[C@@]1(C)CC[C@@](C)(C(C)C)c2cc3c4c(c[nH]c4c21)C[C@@H](CO)NC(=O)[C@H](C(C)C)N3C"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Lyngbyatoxin A to teleocidin B-1 (19R,25S)"
+                },
+                {
+                    "substrate": "C=C[C@@](C)(CCC=C(C)C)c1ccc2c3c(c[nH]c13)C[C@@H](CO)NC(=O)[C@H](C(C)C)N2C",
+                    "products": [
+                        "C=C[C@@]1(C)CC[C@](C)(C(C)C)c2cc3c4c(c[nH]c4c21)C[C@@H](CO)NC(=O)[C@H](C(C)C)N3C"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Lyngbyatoxin A to teleocidin B-4 (19R,25R)"
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "Heterologous expression",
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1021/ja505224r"
+                ]
+            }
+        }
+    ]
+}
