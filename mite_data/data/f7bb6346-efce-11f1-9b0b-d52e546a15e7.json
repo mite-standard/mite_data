@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "Radical SAM epimerase that inverts C-5''' of neomycin C to give neomycin B, the last step of neomycin biosynthesis. The reaction consumes one equivalent of SAM, and C-249 supplies the hydrogen atom for the epimerization. Also converts neomycin Y2 to Y1 with lower efficiency.",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,78 @@
     ],
     "enzyme": {
         "name": "NeoN",
+        "description": "Radical SAM enzyme",
+        "references": [
+            "doi:10.1021/ja507759f"
+        ],
         "databaseIds": {
             "uniprot": "Q53U14",
-            "genpept": ""
+            "genpept": "BAD95825.1"
         },
-        "references": [
-            "doi:"
-        ]
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ],
+            "inorganic": [
+                "FeS"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Epimerization"
+            ],
+            "description": "C-5''' epimerization of neomycin C to neomycin B, the last step of neomycin biosynthesis.",
+            "reactionSMARTS": "NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O[C@H]4O[C@H](CN)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O>>NC[C@@H]1O[C@H](O[C@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](N)C[C@H](N)[C@H]3O[C@H]3O[C@H](CN)[C@@H](O)[C@H](O)[C@H]3N)O[C@@H]2CO)[C@H](N)[C@@H](O)[C@@H]1O",
             "reactions": [
                 {
+                    "substrate": "NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O[C@H]4O[C@H](CN)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O",
                     "products": [
-                        ""
-                    ]
+                        "NC[C@@H]1O[C@H](O[C@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](N)C[C@H](N)[C@H]3O[C@H]3O[C@H](CN)[C@@H](O)[C@H](O)[C@H]3N)O[C@@H]2CO)[C@H](N)[C@@H](O)[C@@H]1O"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Neomycin C (CHEBI:53634) to neomycin B (CHEBI:7508)"
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay",
+                    "Site-directed mutagenesis"
+                ],
+                "references": [
+                    "doi:10.1021/ja507759f"
+                ]
+            },
+            "databaseIds": {
+                "rhea": "47692"
+            }
+        },
+        {
+            "tailoring": [
+                "Epimerization"
+            ],
+            "description": "C-5''' epimerization of neomycin Y2 to neomycin Y1 (6'''-deamino-6'''-hydroxy analogues), with lower efficiency than neomycin C.",
+            "reactionSMARTS": "NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O[C@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O>>NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O[C@H]4O[C@@H](CO)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O",
+            "reactions": [
+                {
+                    "substrate": "NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O[C@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O",
+                    "products": [
+                        "NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O[C@H]4O[C@@H](CO)[C@@H](O)[C@H](O)[C@H]4N)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Neomycin Y2 to neomycin Y1."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay",
+                    "Site-directed mutagenesis"
+                ],
+                "references": [
+                    "doi:10.1021/ja507759f"
+                ]
+            }
         }
     ]
 }
