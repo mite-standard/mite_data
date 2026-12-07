@@ -1,0 +1,115 @@
+{
+    "accession": "MITE9999999",
+    "status": "pending",
+    "comment": "BtnX is a highly promiscuous halogenase that accepts a wide range of carboxylic acid-containing substrates.",
+    "changelog": [
+        {
+            "version": "1",
+            "date": "2026-12-07",
+            "contributors": [
+                "0009-0008-9239-6036"
+            ],
+            "reviewers": [
+                "BBBBBBBBBBBBBBBBBBBBBBBB"
+            ],
+            "comment": "New entry."
+        }
+    ],
+    "enzyme": {
+        "name": "BtnX",
+        "description": "Non-heme halogenase",
+        "references": [
+            "doi:10.1038/s41586-026-10716-z"
+        ],
+        "databaseIds": {
+            "uniprot": "A8LT50",
+            "genpept": "ABV95417.1"
+        },
+        "cofactors": {
+            "organic": [
+                "a-Ketoglutaric acid"
+            ],
+            "inorganic": [
+                "Fe"
+            ]
+        }
+    },
+    "reactions": [
+        {
+            "tailoring": [
+                "Halogenation"
+            ],
+            "description": "Chlorination of biotin and a broad range of alternative substrates by BtnX. Biotin is proposed to be its native substrate.",
+            "reactionSMARTS": "[#6:1](-[#6:3](-[#8:5])=[#8:4])-[#6:2]>>[#6:2]-[#6:1](-[#6:3](-[#8:5])=[#8:4])-[Cl]",
+            "reactions": [
+                {
+                    "substrate": "O=C(O)CCCCC1SCC2NC(=O)NC21",
+                    "products": [
+                        "O=C1NC2CSC(CCCC(Cl)C(=O)O)C2N1"
+                    ],
+                    "isIntermediate": false,
+                    "description": "BtnX catalyses the conversion of biotin (vitamin B7) into (2R)-2-chlorobiotin (chlorovitamin B7)."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay",
+                    "Site-directed mutagenesis"
+                ],
+                "references": [
+                    "doi:10.1038/s41586-026-10716-z"
+                ]
+            }
+        },
+        {
+            "tailoring": [
+                "Halogenation"
+            ],
+            "description": "BtnX can also catalyse the bromination of biotin.",
+            "reactionSMARTS": "[#6:1](-[#6:3](-[#8:5])=[#8:4])-[#6:2]>>[#6:2]-[#6:1](-[#6:3](-[#8:5])=[#8:4])-Br",
+            "reactions": [
+                {
+                    "substrate": "O=C(O)CCCCC1SCC2NC(=O)NC21",
+                    "products": [
+                        "O=C1NC2CSC(CCCC(Br)C(=O)O)C2N1"
+                    ],
+                    "isIntermediate": false,
+                    "description": "BtnX catalyses the conversion of biotin into 2-bromobiotin."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1038/s41586-026-10716-z"
+                ]
+            }
+        },
+        {
+            "tailoring": [
+                "Other"
+            ],
+            "description": "BtnX can also catalyse the azidation of biotin.",
+            "reactionSMARTS": "[#6:1](-[#6:5])-[#6:2](=[#8:4])-[#8:3]>>[#6:5]-[#6:1](-[#7]=[#7;+]=[#7;-])-[#6:2](=[#8:4])-[#8:3]",
+            "reactions": [
+                {
+                    "substrate": "O=C(O)CCCCC1SCC2NC(=O)NC21",
+                    "products": [
+                        "[N-]=[N+]=NC(CCCC1SCC2NC(=O)NC21)C(=O)O"
+                    ],
+                    "isIntermediate": false,
+                    "description": "BtnX catalyses the conversion of biotin into 2-azidobiotin."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1038/s41586-026-10716-z"
+                ]
+            }
+        }
+    ]
+}
