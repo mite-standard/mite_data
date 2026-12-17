@@ -1,0 +1,66 @@
+{
+    "accession": "MITE9999999",
+    "status": "pending",
+    "comment": "Twitch radical SAM epimerase of hygromycin B biosynthesis. Inverts C2' of the galactosyl unit of galacamine, converting the D-galactose residue into D-talose (talamine). Redox-neutral: Cys183 returns a solvent-derived hydron to C2'. Mutating Cys183 unmasks a latent C2'-dehydrogenase activity.",
+    "changelog": [
+        {
+            "version": "1",
+            "date": "2026-12-17",
+            "contributors": [
+                "0009-0003-3131-7166"
+            ],
+            "reviewers": [
+                "BBBBBBBBBBBBBBBBBBBBBBBB"
+            ],
+            "comment": "New entry."
+        }
+    ],
+    "enzyme": {
+        "name": "HygY",
+        "description": "Radical SAM enzyme",
+        "references": [
+            "doi:10.1021/jacs.1c05727"
+        ],
+        "databaseIds": {
+            "uniprot": "UPI00006843C9",
+            "genpept": "CAF31849.1",
+            "mibig": "BGC0000699"
+        },
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ],
+            "inorganic": [
+                "FeS"
+            ]
+        }
+    },
+    "reactions": [
+        {
+            "tailoring": [
+                "Epimerization"
+            ],
+            "description": "Redox-neutral C2' epimerization on the galactosyl unit of the pseudodisaccharide galacamine. The 5'-deoxyadenosyl radical abstracts H from C2'; Cys183 then delivers a hydron to the re face of the C2' radical, giving talamine. One SAM is reductively cleaved per turnover.",
+            "reactionSMARTS": "N[C@@H]1C[C@H](N)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2O)[C@H]1O>>N[C@@H]1C[C@H](N)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@@H]2O)[C@H]1O",
+            "reactions": [
+                {
+                    "substrate": "N[C@@H]1C[C@H](N)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2O)[C@H]1O",
+                    "products": [
+                        "N[C@@H]1C[C@H](N)[C@@H](O)[C@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@@H]2O)[C@H]1O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "Galacamine, 5-O-(beta-D-galactopyranosyl)-2-deoxystreptamine, to talamine, the beta-D-talosyl C2' epimer."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay",
+                    "Site-directed mutagenesis"
+                ],
+                "references": [
+                    "doi:10.1021/jacs.1c05727"
+                ]
+            }
+        }
+    ]
+}
