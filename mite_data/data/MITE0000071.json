@@ -1,6 +1,6 @@
 {
     "accession": "MITE0000071",
-    "status": "active",
+    "status": "pending",
     "comment": "Flavin-dependent halogenase with phenolic substrate",
     "changelog": [
         {
@@ -46,6 +46,17 @@
                 "0000-0001-6534-6609"
             ],
             "comment": "Replaced retired UniProtKB ID with UniParc ID."
+        },
+        {
+            "version": "5",
+            "date": "2026-12-21",
+            "contributors": [
+                "0009-0000-8651-1669"
+            ],
+            "reviewers": [
+                "BBBBBBBBBBBBBBBBBBBBBBBB"
+            ],
+            "comment": ""
         }
     ],
     "enzyme": {
