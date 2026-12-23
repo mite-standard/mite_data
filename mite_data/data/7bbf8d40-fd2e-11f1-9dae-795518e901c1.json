@@ -23,7 +23,8 @@
         ],
         "databaseIds": {
             "uniprot": "O31423",
-            "genpept": "CAB11985.2"
+            "genpept": "CAB11985.2",
+            "mibig": "BGC0000601"
         },
         "cofactors": {
             "organic": [
