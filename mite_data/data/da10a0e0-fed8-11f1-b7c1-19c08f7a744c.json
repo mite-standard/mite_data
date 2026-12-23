@@ -1,0 +1,73 @@
+{
+    "accession": "MITE9999999",
+    "status": "pending",
+    "comment": "Radical SAM dehydrogenase of the butirosin pathway in Bacillus circulans. Oxidises the C3 secondary alcohol of 2-deoxy-scyllo-inosamine to the ketone amino-DOI, the third step of 2-deoxystreptamine biosynthesis. Two [4Fe-4S] clusters; one SAM consumed per turnover.",
+    "changelog": [
+        {
+            "version": "1",
+            "date": "2026-12-23",
+            "contributors": [
+                "0009-0003-3131-7166"
+            ],
+            "reviewers": [
+                "BBBBBBBBBBBBBBBBBBBBBBBB"
+            ],
+            "comment": "New entry."
+        }
+    ],
+    "enzyme": {
+        "name": "BtrN",
+        "description": "Radical SAM enzyme",
+        "references": [
+            "doi:10.1021/ja072481t",
+            "doi:10.1021/bi9022126"
+        ],
+        "databaseIds": {
+            "uniprot": "Q8G907",
+            "genpept": "BAE07062.1",
+            "mibig": "BGC0000693"
+        },
+        "cofactors": {
+            "organic": [
+                "SAM"
+            ],
+            "inorganic": [
+                "FeS"
+            ]
+        }
+    },
+    "reactions": [
+        {
+            "tailoring": [
+                "Oxidation"
+            ],
+            "description": "Two-electron oxidation of the C3 secondary hydroxyl of 2-deoxy-scyllo-inosamine (DOIA) to the ketone, giving 3-amino-2,3-dideoxy-scyllo-inosose (amino-DOI). The 5'-deoxyadenosyl radical abstracts the C3 hydrogen directly from the substrate; the C3 stereocentre is destroyed.",
+            "reactionSMARTS": "[#7:1]-[#6@H:2]1-[#6:3]-[#6@@H;H1:4](-[#8;H1:5])-[#6@H:6](-[#8:7])-[#6@@H:8](-[#8:9])-[#6@@H:10]-1-[#8:11]>>[#7:1]-[#6@H:2]1-[#6:3]-[#6;H0:4](=[#8;H0:5])-[#6@H:6](-[#8:7])-[#6@@H:8](-[#8:9])-[#6@@H:10]-1-[#8:11]",
+            "reactions": [
+                {
+                    "substrate": "N[C@H]1C[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
+                    "products": [
+                        "N[C@H]1CC(=O)[C@H](O)[C@@H](O)[C@@H]1O"
+                    ],
+                    "isIntermediate": true,
+                    "description": "DOIA to amino-DOI. BtrS then transaminates amino-DOI to 2-deoxystreptamine, the aminocyclitol core of butirosin B."
+                }
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay",
+                    "Knock-out studies",
+                    "Site-directed mutagenesis"
+                ],
+                "references": [
+                    "doi:10.1021/ja072481t",
+                    "doi:10.1021/bi9022126"
+                ]
+            },
+            "databaseIds": {
+                "rhea": "34275",
+                "ec": "1.1.99.38"
+            }
+        }
+    ]
+}
