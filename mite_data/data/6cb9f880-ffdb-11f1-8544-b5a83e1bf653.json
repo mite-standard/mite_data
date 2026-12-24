@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "ATP dependent asparagine synthetase like nitrile synthetase installing a C terminal nitrile on the PesA2 derived peptide",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,50 @@
     ],
     "enzyme": {
         "name": "PesC",
-        "databaseIds": {
-            "uniprot": "",
-            "genpept": "WP_061142664"
-        },
+        "description": "RiPP tailoring enzyme",
         "references": [
-            "doi:"
-        ]
+            "doi:10.1021/jacs.6c05460"
+        ],
+        "databaseIds": {
+            "genpept": "KWW17523.1"
+        },
+        "cofactors": {
+            "organic": [
+                "Adenosine triphosphate"
+            ],
+            "inorganic": [
+                "Mg"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Other"
+            ],
+            "description": "Conversion of C terminal carboxylate to nitrile on the 8 mer PesA2 derived peptide",
+            "reactionSMARTS": "[CH2:1]([C:2](=[O:3])[NH2:4])[CH:5]([NH:6])[C:7](=[O:8])[OH:9]>>[CH2:1]([C:2](=[O:3])[NH2:4])[CH:5]([NH:6])[C:7]#[N:9]",
             "reactions": [
                 {
+                    "substrate": "CC(C)CC(N)C(=O)NC(CC(C)C)C(=O)NCC(=O)N1CC(O)CC1C(=O)NC(CCCNC(=N)N)C(=O)NC(C(=O)NC(C(=O)NC(CC(N)=O)C(=O)O)C(O)C(=O)O)C(C)C",
                     "products": [
-                        ""
-                    ]
+                        "CC(C)CC(N)C(=O)NC(CC(C)C)C(=O)NCC(=O)N1CC(O)CC1C(=O)NC(CCCNC(=N)N)C(=O)NC(C(=O)NC(C(=O)NC(C#N)CC(N)=O)C(O)C(=O)O)C(C)C"
+                    ],
+                    "isIntermediate": true,
+                    "description": "C terminal carboxylic acid 8 mer precursor peptide (PesA2 derived)"
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1021/jacs.6c05460"
+                ]
+            },
+            "databaseIds": {
+                "ec": "6.3.5.4"
+            }
         }
     ]
 }
