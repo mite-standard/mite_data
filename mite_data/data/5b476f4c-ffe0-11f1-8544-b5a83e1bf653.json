@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "Alpha-KG-dependent L-Lys C3 hydroxylase from the bif BGC (PV425438.1); mature biffamycin A carries 3R-O-alpha-D-mannosyl-D-Lys",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,48 @@
     ],
     "enzyme": {
         "name": "BifN",
+        "description": "oxygenase",
+        "references": [
+            "doi:10.1002/anie.202511349"
+        ],
         "databaseIds": {
-            "uniprot": "",
             "genpept": "XQW53505.1"
         },
-        "references": [
-            "doi:"
-        ]
+        "cofactors": {
+            "organic": [
+                "a-Ketoglutaric acid"
+            ],
+            "inorganic": [
+                "Fe"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Hydroxylation"
+            ],
+            "description": "C3 hydroxylation of free L-Lys to 3-OH-L-Lys (Fmoc LC-MS assay; scaffold context: 3R-O-alpha-D-mannosyl-D-Lys)",
+            "reactionSMARTS": "[#7:1][#6:2](-[#6:8](=[#8:9])-[#8:10])-[#6:3]-[#6:4]-[#6:5]-[#6:6]-[#7:7]>>[#7:1][#6:2](-[#6:8](=[#8:9])-[#8:10])-[#6:3](-[#8:11])-[#6:4]-[#6:5]-[#6:6]-[#7:7]",
             "reactions": [
                 {
+                    "substrate": "NCCCC[C@@H](N)C(=O)O",
                     "products": [
-                        ""
-                    ]
+                        "NCCC[C@@H](O)[C@@H](N)C(=O)O"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Free L-lysine substrate used in the in vitro BifN assay"
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "Heterologous expression",
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1002/anie.202511349"
+                ]
+            }
         }
     ]
 }
