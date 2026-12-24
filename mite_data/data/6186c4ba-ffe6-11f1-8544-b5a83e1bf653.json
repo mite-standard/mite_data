@@ -16,13 +16,13 @@
         }
     ],
     "enzyme": {
-        "name": "BifN",
+        "name": "BifK",
         "description": "halogenase",
         "references": [
             "doi:10.1002/anie.202511349"
         ],
         "databaseIds": {
-            "genpept": "XQW53505.1"
+            "genpept": "XQW53508.1"
         }
     },
     "reactions": [
