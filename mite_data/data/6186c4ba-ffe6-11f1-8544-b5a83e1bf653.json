@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "Flavin-dependent halogenase from Streptomyces albidoflavus S4 (PV425438.1), catalyzing C5 chlorination of 4-MeO-L-Trp en route to biffamycin A",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,38 @@
     ],
     "enzyme": {
         "name": "BifN",
-        "databaseIds": {
-            "uniprot": "",
-            "genpept": "XQW53505"
-        },
+        "description": "halogenase",
         "references": [
-            "doi:"
-        ]
+            "doi:10.1002/anie.202511349"
+        ],
+        "databaseIds": {
+            "genpept": "XQW53505.1"
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Halogenation"
+            ],
+            "description": "C5 chlorination of 4-MeO-L-Trp to 5-Cl-4-MeO-L-Trp; requires bifEFIJK in S. coelicolor M1152 (partner/flavin-reductase context: BifI)",
+            "reactionSMARTS": "[#7:1]-[#6:2](-[#6:14](-[#8:16])=[#8:15])-[#6:3]-[#6:4]1:[#6:13]2:[#6:9](:[#6:10]:[#6:11]:[#7:12]:2):[#6:8]:[#6:7]:[#6:5]:1-[#8:6]-[#6:17]>>[#7:1]-[#6:2](-[#6:14](-[#8:16])=[#8:15])-[#6:3]-[#6:4]1:[#6:13]2:[#6:9](:[#6:10]:[#6:11]:[#7:12]:2):[#6:8]:[#6:7](-[Cl]):[#6:5]:1-[#8:6]-[#6:17]",
             "reactions": [
                 {
+                    "substrate": "COc1ccc2cc[nH]c2c1CC(N)C(=O)O",
                     "products": [
-                        ""
-                    ]
+                        "COc1c(Cl)cc2cc[nH]c2c1CC(N)C(=O)O"
+                    ],
+                    "isIntermediate": true
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "Heterologous expression"
+                ],
+                "references": [
+                    "doi:10.1002/anie.202511349"
+                ]
+            }
         }
     ]
 }
