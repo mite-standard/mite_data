@@ -1,6 +1,7 @@
 {
     "accession": "MITE9999999",
     "status": "pending",
+    "comment": "Heme dependent L Trp C4 hydroxylase from the bif BGC",
     "changelog": [
         {
             "version": "1",
@@ -16,29 +17,48 @@
     ],
     "enzyme": {
         "name": "BifE",
+        "description": "oxygenase",
+        "references": [
+            "doi:10.1002/anie.202511349"
+        ],
         "databaseIds": {
-            "uniprot": "",
             "genpept": "XQW53514.1"
         },
-        "references": [
-            "doi:"
-        ]
+        "cofactors": {
+            "organic": [
+                "Heme"
+            ],
+            "inorganic": [
+                "Fe"
+            ]
+        }
     },
     "reactions": [
         {
-            "evidence": {
-                "evidenceCode": [],
-                "references": [
-                    "doi:"
-                ]
-            },
+            "tailoring": [
+                "Hydroxylation"
+            ],
+            "description": "C4 hydroxylation of free L Trp to 4 OH L Trp en route to 5 Cl 4 MeO L Trp",
+            "reactionSMARTS": "[#6:1]1:[#6:9]2:[#6:4](:[#6:5](-[#6:10]-[#6:11](-[#6:13](-[#8:15])=[#8:14])-[#7:12]):[#6:6]:[#6:7]:[#6:8]:2):[#7:3]:[#6:2]:1>>[#6:1]1:[#6:9]2:[#6:4](:[#6:5](-[#6:10]-[#6:11](-[#6:13](-[#8:15])=[#8:14])-[#7:12]):[#6:6](-[#8]):[#6:7]:[#6:8]:2):[#7:3]:[#6:2]:1",
             "reactions": [
                 {
+                    "substrate": "NC(Cc1cccc2cc[nH]c12)C(=O)O",
                     "products": [
-                        ""
-                    ]
+                        "NC(Cc1c(O)ccc2cc[nH]c12)C(=O)O"
+                    ],
+                    "isIntermediate": false,
+                    "description": "Free L tryptophan monomer used in the in vitro BifE assay"
                 }
-            ]
+            ],
+            "evidence": {
+                "evidenceCode": [
+                    "Heterologous expression",
+                    "In vitro assay"
+                ],
+                "references": [
+                    "doi:10.1002/anie.202511349"
+                ]
+            }
         }
     ]
 }
